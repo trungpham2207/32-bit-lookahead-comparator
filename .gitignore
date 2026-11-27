@@ -1,0 +1,4 @@
+*.fst
+*.vcd
+work/
+*.o
